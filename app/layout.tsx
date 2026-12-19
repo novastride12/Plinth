@@ -29,13 +29,13 @@ const numeric = localFont({
 export const metadata: Metadata = {
   title: "Plinth",
   description: "An independent guide to Indian property, with Bengaluru in focus.",
-  icons: { icon: { url: "/images/plinth-favicon.png", type: "image/png", sizes: "64x64" } },
+  icons: { icon: { url: "/Plinth/images/plinth-favicon.png", type: "image/png", sizes: "64x64" } },
 };
 
 function BrandLink() {
   return (
     <Link className="wordmark" href="/" aria-label="Plinth home">
-      <Image src="/images/plinth-wordmark.webp" alt="" width={346} height={185} />
+      <Image src="/Plinth/images/plinth-wordmark.webp" alt="" width={346} height={185} />
     </Link>
   );
 }
