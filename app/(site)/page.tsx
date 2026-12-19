@@ -11,7 +11,7 @@ export default function HomePage() {
   return (
     <main id="main" className="editorial-home">
       <section className="editorial-hero" aria-labelledby="hero-title">
-        <Image className="hero-image" src="/images/bengaluru-residence.webp" alt="" fill priority sizes="100vw" />
+        <Image className="hero-image" src="/Plinth/images/bengaluru-residence.webp" alt="" fill priority sizes="100vw" />
         <div className="shell editorial-intro">
           <p className="editorial-kicker">India · Bengaluru</p>
           <h1 id="hero-title">Understand every <em>square foot.</em></h1>
